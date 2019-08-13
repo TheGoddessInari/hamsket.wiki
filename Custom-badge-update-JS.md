@@ -8,7 +8,7 @@ The function signature is (for Hamsket)
 
 This depends heavily on what a user would consider direct or indirect from a particular service. Most services don't have a concept of indirect notifications.
 
-As much as possible, these should be written in a modern style and be performant and perform as little work as is feasible for each service.
+As much as possible, these should be written in a modern style andperform as little work as is feasible for each service while doing the necessary work as quickly as possible.
 
 ## Example
 
