@@ -4,7 +4,7 @@ So you want to identify and count any elements corresponding to a direct or indi
 
 The function signature is (for Hamsket)
 
-window.hamsket.updateBadge = function(direct, indirect = 0)
+`window.hamsket.updateBadge = function(direct, indirect = 0)`
 
 This depends heavily on what a user would consider direct or indirect from a particular service. Most services don't have a concept of indirect notifications.
 
